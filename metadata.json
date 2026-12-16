@@ -1,0 +1,6 @@
+{
+  "name": "K9 DAIRY DELIGHTS — Cash Memo & Billing",
+  "description": "Offline A5 cash memo, billing, customer directory, and UPI QR receipt generator for K9 DAIRY DELIGHTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
